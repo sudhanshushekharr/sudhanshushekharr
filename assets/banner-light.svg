@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" role="img" aria-label="Sudhanshu Shekhar, software engineer building LLM backends">
+<style>.b{transform-box:fill-box;transform-origin:0 50%;animation:g .5s cubic-bezier(.2,.7,.2,1) backwards}@keyframes g{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.b{animation:none}}</style>
+<rect x=".5" y=".5" width="879" height="249" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="36" y="104" font-size="42" font-weight="700" letter-spacing="-1" fill="#1f2328">Sudhanshu</text>
+<text x="36" y="150" font-size="42" font-weight="700" letter-spacing="-1" fill="#1f2328">Shekhar</text>
+<text x="37" y="190" font-size="19" fill="#59636e">I build LLM backends that hold up</text></g>
+<line x1="400" y1="36" x2="400" y2="214" stroke="#d1d9e0"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16">
+<text x="428" y="60" fill="#59636e">plan</text><rect class="b" style="animation-delay:0.15s" x="520" y="46" width="60" height="18" rx="4" fill="#c8d1da"/>
+<text x="428" y="96" fill="#59636e">retrieve</text><rect class="b" style="animation-delay:0.37s" x="565" y="82" width="95" height="18" rx="4" fill="#c8d1da"/>
+<text x="428" y="132" fill="#1f2328">judge</text><rect class="b" style="animation-delay:0.59s" x="655" y="118" width="120" height="18" rx="4" fill="#c2700a"/>
+<text x="428" y="168" fill="#59636e">verify</text><rect class="b" style="animation-delay:0.81s" x="770" y="154" width="50" height="18" rx="4" fill="#c8d1da"/>
+<text x="428" y="204" fill="#59636e">ship</text><rect class="b" style="animation-delay:1.03s" x="816" y="190" width="34" height="18" rx="4" fill="#c8d1da"/>
+</g></svg>
